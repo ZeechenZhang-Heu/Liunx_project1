@@ -1,0 +1,1 @@
+cmd_/home/book/nfs/drivers_projects/work/i2c_generic.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/nfs/drivers_projects/work/i2c_generic.ko /home/book/nfs/drivers_projects/work/i2c_generic.o /home/book/nfs/drivers_projects/work/i2c_generic.mod.o

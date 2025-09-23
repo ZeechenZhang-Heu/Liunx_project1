@@ -1,0 +1,1 @@
+cmd_/home/book/nfs/drivers_projects/work/mpu6050.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/nfs/drivers_projects/work/mpu6050.ko /home/book/nfs/drivers_projects/work/mpu6050.o /home/book/nfs/drivers_projects/work/mpu6050.mod.o

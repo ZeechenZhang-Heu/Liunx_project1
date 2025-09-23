@@ -1,0 +1,37 @@
+# 忽略所有编译产物
+*.o
+*.ko
+*.mod.*
+*.symvers
+*.order
+
+# 忽略内核构建目录
+*.tmp_versions
+*.Module.symvers
+*.Module.markers
+*.modules.order
+
+# 忽略临时文件
+*~
+.*.swp
+*.bak
+*.orig
+*.rej
+*.log
+*.d
+
+# 忽略生成的文件夹
+/build/
+/*.mod.c
+
+# 忽略生成的内核配置文件
+/Module.symvers
+/Module.markers
+/modules.order
+
+# 忽略tags文件
+/tags
+/TAGS
+
+# 忽略cscope生成的文件
+/cscope.*

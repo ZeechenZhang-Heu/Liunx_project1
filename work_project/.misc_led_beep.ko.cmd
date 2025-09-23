@@ -1,0 +1,1 @@
+cmd_/home/book/nfs/drivers_projects/work/misc_led_beep.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/nfs/drivers_projects/work/misc_led_beep.ko /home/book/nfs/drivers_projects/work/misc_led_beep.o /home/book/nfs/drivers_projects/work/misc_led_beep.mod.o

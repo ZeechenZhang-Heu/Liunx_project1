@@ -1,0 +1,1 @@
+cmd_/home/book/nfs/drivers_projects/work/work.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/nfs/drivers_projects/work/work.ko /home/book/nfs/drivers_projects/work/work.o /home/book/nfs/drivers_projects/work/work.mod.o

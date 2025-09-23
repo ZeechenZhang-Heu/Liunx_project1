@@ -1,0 +1,1 @@
+cmd_/home/book/nfs/drivers_projects/work/dh11.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/nfs/drivers_projects/work/dh11.ko /home/book/nfs/drivers_projects/work/dh11.o /home/book/nfs/drivers_projects/work/dh11.mod.o

@@ -1,0 +1,1 @@
+cmd_/home/book/nfs/drivers_projects/work/am2320.ko := arm-linux-gnueabihf-ld -EL -r  -T ./scripts/module-common.lds --build-id  -o /home/book/nfs/drivers_projects/work/am2320.ko /home/book/nfs/drivers_projects/work/am2320.o /home/book/nfs/drivers_projects/work/am2320.mod.o

@@ -1,0 +1,24 @@
+#ifndef __APP_PWM_H
+#define __APP_PWM_H
+
+#define PMW_PATH "/sys/class/pwm/"
+
+#define PWM3_CHIP_PATH "pwmchip2/"
+#define PWM2_CHIP_PATH "pwmchip1/"
+
+#define PWM_NAME "pwm0/"
+
+#define PWM3_EXPORT_PATH PMW_PATH PWM3_CHIP_PATH "export"
+#define PWM3_ENABLE_PATH PMW_PATH PWM3_CHIP_PATH PWM_NAME "enable"
+#define PWM3_PERIOD_PATH PMW_PATH PWM3_CHIP_PATH PWM_NAME "period"
+#define PWM3_DUTY_PATH PMW_PATH PWM3_CHIP_PATH PWM_NAME "duty_cycle"
+#define PWM3_UNEXPORT_PATH PMW_PATH PWM3_CHIP_PATH "unexport"
+
+#define PWM2_EXPORT_PATH PMW_PATH PWM2_CHIP_PATH "export"
+#define PWM2_ENABLE_PATH PMW_PATH PWM2_CHIP_PATH PWM_NAME "enable"
+#define PWM2_PERIOD_PATH PMW_PATH PWM2_CHIP_PATH PWM_NAME "period"
+#define PWM2_DUTY_PATH PMW_PATH PWM2_CHIP_PATH PWM_NAME "duty_cycle"
+#define PWM2_UNEXPORT_PATH PMW_PATH PWM2_CHIP_PATH "unexport"
+
+
+#endif
